@@ -1,0 +1,37 @@
+{
+  "name": "react-context-part-4",
+  "version": "1.0.0",
+  "description": "A React application demonstrating context API for managing cart state.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "keywords": [
+    "react",
+    "context",
+    "cart",
+    "state management"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-router": "^5.2.0",
+    "js-cookie": "^3.0.1"
+  },
+  "devDependencies": {
+    "react-scripts": "4.0.3"
+  },
+  "homepage": "http://yourhomepage.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/react-context-part-4.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/react-context-part-4/issues"
+  }
+}
